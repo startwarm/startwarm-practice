@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "id": "react-vite",
+  "name": "React + Vite",
+  "version": "1.0.0",
+  "language": "TypeScript",
+  "runtime": "Node.js 24.22.1",
+  "technologies": [
+    "react",
+    "vite",
+    "typescript"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "frontend",
+    "accessibility",
+    "state-management"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "npm ci",
+      "npm test",
+      "npm run build"
+    ],
+    "result": "1 contract test, TypeScript check and Vite 8.4.5 production build passed.",
+    "verifiedAt": "2026-12-24T01:00:00.000Z"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "npm ci"
+  ],
+  "startCommand": "npm run dev",
+  "contentHash": "sha256:3cacab8198d1f9a0c8544192b17a83147d78ca954416a273a75d5427701ec447",
+  "releaseId": "starter-react-vite-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

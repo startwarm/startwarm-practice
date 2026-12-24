@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "id": "aspnet-core",
+  "name": "ASP.NET Core API",
+  "version": "1.0.0",
+  "language": "C#",
+  "runtime": "10.0.403",
+  "technologies": [
+    "c#",
+    "csharp",
+    "asp.net",
+    "asp.net core",
+    ".net"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "validation",
+    "persistence"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "dotnet restore tests/Catalogue.Tests.csproj --locked-mode",
+      "dotnet test tests/Catalogue.Tests.csproj --no-restore"
+    ],
+    "result": "2 HTTP integration tests passed with .NET SDK 10.0.403 / net10.0.",
+    "verifiedAt": "2026-11-08T13:55:52.810191+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "dotnet restore tests/Catalogue.Tests.csproj --locked-mode"
+  ],
+  "startCommand": "dotnet run --project src/Catalogue.csproj",
+  "contentHash": "sha256:bbbad57bfea5efc6ccf2a5cf38ab47f15bb014531d90fe3e2bce0c3850f5edc9",
+  "releaseId": "starter-aspnet-core-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

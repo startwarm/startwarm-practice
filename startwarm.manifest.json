@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "id": "django",
+  "name": "Django service",
+  "version": "1.0.0",
+  "language": "Python",
+  "runtime": "3.12",
+  "technologies": [
+    "django"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "orm",
+    "authorization"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "python -m venv .venv",
+      "source .venv/bin/activate",
+      "pip install -r requirements.lock",
+      "python manage.py test"
+    ],
+    "result": "2 API tests passed with Python 3.12.3 and Django 5.2.20 LTS.",
+    "verifiedAt": "2026-12-24T01:00:00.000Z"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "python -m venv .venv",
+    "source .venv/bin/activate",
+    "pip install -r requirements.lock"
+  ],
+  "startCommand": "python manage.py runserver 127.0.0.1:3001",
+  "contentHash": "sha256:ec99cbf9040eb90b459a59050f785c0196540e5b6ef22186af816ff2ad5a64cf",
+  "releaseId": "starter-django-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

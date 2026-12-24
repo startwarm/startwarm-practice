@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "angular",
+  "name": "Angular frontend",
+  "version": "1.0.0",
+  "language": "TypeScript",
+  "runtime": "Node.js 24.22.1",
+  "technologies": [
+    "angular"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "frontend",
+    "accessibility",
+    "state-management"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "npm ci",
+      "npm test",
+      "npm run build"
+    ],
+    "result": "1 contract test and Angular 22.3.4 production build passed.",
+    "verifiedAt": "2026-12-24T01:00:00.000Z"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "npm ci"
+  ],
+  "startCommand": "npm run dev",
+  "contentHash": "sha256:0bec7857b6d5950fce6d4221296f1566d8575bca6201983b023d3f6eb873087b",
+  "releaseId": "starter-angular-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

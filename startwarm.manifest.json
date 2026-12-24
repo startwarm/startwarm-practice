@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "go-api",
+  "name": "Go HTTP service",
+  "version": "1.0.0",
+  "language": "Go",
+  "runtime": "1.23.4",
+  "technologies": [
+    "go",
+    "golang"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "concurrency",
+    "testing"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "go test ./...",
+      "go build ."
+    ],
+    "result": "1 HTTP contract test and Go build passed with Go 1.23.4.",
+    "verifiedAt": "2026-11-08T13:55:52.811649+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "go test ./..."
+  ],
+  "startCommand": "go run .",
+  "contentHash": "sha256:a5fbf712ae7f7457134fda38952c2e7b0c8d0ccfb785113db094c24571cc7cd8",
+  "releaseId": "starter-go-api-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

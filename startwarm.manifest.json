@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "id": "fastapi",
+  "name": "FastAPI service",
+  "version": "1.0.0",
+  "language": "Python",
+  "runtime": "3.12",
+  "technologies": [
+    "python",
+    "fastapi"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "validation",
+    "async"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "python -m venv .venv",
+      "source .venv/bin/activate",
+      "pip install -r requirements.lock",
+      "pytest -q"
+    ],
+    "result": "2 API tests passed with Python 3.12.14 and FastAPI 0.162.2.",
+    "verifiedAt": "2026-11-08T13:55:52.810568+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "python -m venv .venv",
+    "source .venv/bin/activate",
+    "pip install -r requirements.lock"
+  ],
+  "startCommand": "uvicorn app:app --reload --host 127.0.0.1 --port 3001",
+  "contentHash": "sha256:33346b6ccc1c09f878eb79ac4c88402f52b12b2ef1315217914b6a087d1d9b5c",
+  "releaseId": "starter-fastapi-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

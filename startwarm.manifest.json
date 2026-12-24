@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "laravel",
+  "name": "Laravel service",
+  "version": "1.0.0",
+  "language": "PHP",
+  "runtime": "PHP 8.4.24",
+  "technologies": [
+    "php",
+    "laravel"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "validation",
+    "persistence"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "composer install --no-interaction",
+      "vendor/bin/phpunit"
+    ],
+    "result": "2 HTTP feature tests (4 assertions) passed with PHP 8.3.6 and Laravel 12.78.0.",
+    "verifiedAt": "2026-12-24T01:00:00.000Z"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "composer install --no-interaction"
+  ],
+  "startCommand": "php artisan serve --host=127.0.0.1 --port=3001",
+  "contentHash": "sha256:2e81f0478e06357a322f3e69b11492b12979dacb87c9d375abcbeb210d05b76c",
+  "releaseId": "starter-laravel-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

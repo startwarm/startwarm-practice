@@ -1,0 +1,26 @@
+{
+  "name": "startwarm/laravel-catalogue",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "12.78.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "11.5.57",
+    "mockery/mockery": "1.6.15"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}

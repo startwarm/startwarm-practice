@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "id": "node-api",
+  "name": "Node.js HTTP API",
+  "version": "1.0.0",
+  "language": "JavaScript",
+  "runtime": "Node.js 24.22.1",
+  "technologies": [
+    "node.js",
+    "nodejs",
+    "javascript",
+    "typescript"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "validation",
+    "concurrency"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "npm test"
+    ],
+    "result": "1 real HTTP contract test passed.",
+    "verifiedAt": "2026-11-08T13:55:52.809766+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "npm test"
+  ],
+  "startCommand": "npm start",
+  "contentHash": "sha256:5e368d1f59dc97404a270e5b668ed5a98b1e9aea17a97be7ffc6fcf1cc9b93aa",
+  "releaseId": "starter-node-api-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

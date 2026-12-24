@@ -2,10 +2,11 @@
 
 Small starter projects for the build tasks on [StartWarm](https://startwarm.dev), where you practise for a software job using its own posting.
 
-Each project is on its own branch and holds the same small library catalogue, with tests:
+Each project is on its own branch. Most hold the same small library catalogue, with tests. The AI agent service adds an assistant that answers questions about it, and needs no API key:
 
 | Project | Language | You need |
 | --- | --- | --- |
+| [AI agent service](../../tree/starter/ai-agent) | Python | Python 3.12 |
 | [ASP.NET Core API](../../tree/starter/aspnet-core) | C# | .NET 10 SDK |
 | [Angular frontend](../../tree/starter/angular) | TypeScript | Node.js 24 |
 | [Django service](../../tree/starter/django) | Python | Python 3.12 |

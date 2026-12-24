@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "id": "ai-agent",
+  "name": "AI agent service",
+  "version": "1.0.0",
+  "language": "Python",
+  "runtime": "3.12",
+  "technologies": [
+    "python",
+    "fastapi",
+    "ai agents"
+  ],
+  "description": "An assistant that answers questions about a six-book library catalogue, through POST /runs. It has an async model interface with a scripted and an offline stand-in and no real model or API key; a turn-limited agent loop that records a step trace; search_books and get_book tools with validated arguments; and a command-line evaluation with seven cases, one of which fails because search only matches exact words. It has no second model or fallback, time or cost limits, permissions, approvals, citation checks, saved runs, embeddings or MCP server",
+  "modules": [
+    "synthetic-library-catalogue",
+    "model-interface",
+    "agent-loop",
+    "tool-registry",
+    "run-trace",
+    "evaluation-runner"
+  ],
+  "taskTypes": [
+    "agents",
+    "tool-use",
+    "retrieval",
+    "evaluation"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "python -m venv .venv",
+      "source .venv/bin/activate",
+      "pip install -r requirements.lock",
+      "pytest -q",
+      "python evaluate.py"
+    ],
+    "result": "10 tests passed and the evaluation passed 6 of 7 cases with Python 3.12.3 and FastAPI 0.162.2.",
+    "verifiedAt": "2026-12-24T04:45:01.772723+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "python -m venv .venv",
+    "source .venv/bin/activate",
+    "pip install -r requirements.lock"
+  ],
+  "startCommand": "uvicorn app:app --reload --host 127.0.0.1 --port 3001",
+  "contentHash": "sha256:c58e2ff79e7f479fe78aa0e09b50ab1ed1122d4fc365135ee3c6ed9be921698b",
+  "releaseId": "starter-ai-agent-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

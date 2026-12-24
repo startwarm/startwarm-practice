@@ -1,0 +1,9 @@
+[
+  { "id": "retries", "question": "Which book explains retries and timeouts?", "expected_book_ids": ["book-2"] },
+  { "id": "schema", "question": "How can I change a database schema safely?", "expected_book_ids": ["book-4"] },
+  { "id": "outage", "question": "What should I read about finding the cause of an outage?", "expected_book_ids": ["book-3"] },
+  { "id": "privilege", "question": "Is there anything on least privilege?", "expected_book_ids": ["book-6"] },
+  { "id": "reviews", "question": "Do you have a book on how teams review work?", "expected_book_ids": ["book-1"] },
+  { "id": "not-in-catalogue", "question": "Do you have a sourdough recipe?", "expected_book_ids": [] },
+  { "id": "different-words", "question": "How do I stop customers being charged twice?", "expected_book_ids": ["book-5"] }
+]

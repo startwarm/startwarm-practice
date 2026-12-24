@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "id": "spring-boot",
+  "name": "Spring Boot API",
+  "version": "1.0.0",
+  "language": "Java",
+  "runtime": "21",
+  "technologies": [
+    "java",
+    "spring",
+    "spring boot"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "api",
+    "validation",
+    "persistence"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "mvn test"
+    ],
+    "result": "2 HTTP integration tests passed with Spring Boot 4.1.4.",
+    "verifiedAt": "2026-12-24T01:00:00.000Z"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "mvn test"
+  ],
+  "startCommand": "mvn spring-boot:run",
+  "contentHash": "sha256:8b1da9fcf593d5e5d33898198d1a5f217ccd00c122bf260f86b689d34358e3d9",
+  "releaseId": "starter-spring-boot-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}

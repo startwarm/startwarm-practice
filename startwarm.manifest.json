@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "id": "nextjs",
+  "name": "Next.js App Router",
+  "version": "1.0.0",
+  "language": "TypeScript",
+  "runtime": "Node.js 24.22.1",
+  "technologies": [
+    "next.js",
+    "nextjs",
+    "typescript"
+  ],
+  "modules": [
+    "synthetic-library-catalogue"
+  ],
+  "taskTypes": [
+    "fullstack",
+    "server-rendering",
+    "api-contracts"
+  ],
+  "status": "local-verified",
+  "validation": {
+    "commands": [
+      "npm ci",
+      "npm test",
+      "npm run build"
+    ],
+    "result": "1 contract test, TypeScript check and Next.js production build passed.",
+    "verifiedAt": "2026-11-08T13:55:52.809268+00:00"
+  },
+  "license": "MIT",
+  "setupCommands": [
+    "npm ci"
+  ],
+  "startCommand": "npm run dev",
+  "contentHash": "sha256:708d0ad539798b34350d108a25fd0234ab31b26dbe6d290b4465703e0a741ce0",
+  "releaseId": "starter-nextjs-1.0.0",
+  "hashAlgorithm": "startwarm-payload-v1"
+}
